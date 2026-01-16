@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastros</title>
+  <link rel="stylesheet" href="/assets/style_cadastros.css">
+</head>
+<body>
+
+  <div class="cad-wrapper">
+    <div class="cad-box">
+      <h1>Lista de Cadastros</h1>
+
+      <% if (usuarios.length === 0) { %>
+        <p class="empty">Nenhum cadastro encontrado.</p>
+      <% } %>
+
+      <ul class="user-list">
+        <% usuarios.forEach(usuario => { %>
+          <li class="user-item">
+            <div class="user-info">
+              <strong><%= usuario.nome %></strong>
+              <span><%= usuario.email %></span>
+            </div>
+
+            <form action="/user/delete" method="post">
+              <input type="hidden" name="email" value="<%= usuario.email %>">
+              <input type="hidden" name="nome" value="<%= usuario.nome %>">
+              <button type="submit" class="btn-delete">Excluir</button>
+            </form>
+          </li>
+        <% }) %>
+      </ul>
+
+      <a href="/homepage" class="btn-back">Voltar</a>
+    </div>
+  </div>
+
+</body>
+</html>

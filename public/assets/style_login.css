@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f5f66, #2e7c85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-wrapper {
+  text-align: center;
+  color: #e0e0e0;
+}
+
+.login-wrapper h1 {
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+  font-weight: 300;
+}
+
+.login-box {
+  background: #0f2226;
+  padding: 30px;
+  width: 360px;
+  border-radius: 6px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #ddd;
+  margin-bottom: 15px;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.input-group .icon {
+  width: 45px;
+  text-align: center;
+  font-size: 18px;
+  color: #444;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  padding: 12px;
+  width: 100%;
+  font-size: 14px;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin: 15px 0 25px;
+  color: #bbb;
+}
+
+.options a {
+  color: #bbb;
+  text-decoration: none;
+}
+
+.options a:hover {
+  text-decoration: underline;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: #4f8890;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #5fa2ab;
+}
+
+.btn-secondary {
+  margin-top: 20px;
+  padding: 14px;
+  width: 360px;
+  border: none;
+  background: #0f2226;
+  color: white;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background: #1b3439;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de usuário</title>
+  <link rel="stylesheet" href="/assets/style_login.css">
+</head>
+<body>
+
+  <div class="login-wrapper">
+    <h1>Cadastrar Usuário</h1>
+
+    <div class="login-box">
+      <form action="/register" method="post">
+
+        <div class="input-group">
+          <span class="icon">👤</span>
+          <input type="nome" name="nome" placeholder="Digite seu nome" required>
+        </div>
+
+        <div class="input-group">
+          <span class="icon">📨</span>
+          <input type="email" name="email" placeholder="Digite seu email" required>
+        </div>
+
+        <button type="submit" class="btn-primary">Cadastrar</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

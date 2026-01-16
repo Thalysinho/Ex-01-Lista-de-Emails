@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f5f66, #2e7c85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cad-wrapper {
+  color: #e0e0e0;
+}
+
+.cad-box {
+  background: #0f2226;
+  width: 520px;
+  padding: 35px;
+  border-radius: 6px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.cad-box h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+.empty {
+  text-align: center;
+  color: #9fbec3;
+  font-size: 14px;
+}
+
+.user-list {
+  list-style: none;
+}
+
+.user-item {
+  background: #162f35;
+  padding: 15px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.user-info strong {
+  display: block;
+  font-size: 15px;
+  color: #ffffff;
+}
+
+.user-info span {
+  font-size: 13px;
+  color: #b5d0d4;
+}
+
+.btn-delete {
+  background: #b94a48;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.btn-delete:hover {
+  background: #d9534f;
+}
+
+.btn-back {
+  display: block;
+  margin-top: 25px;
+  text-align: center;
+  padding: 12px;
+  background: #4f8890;
+  color: white;
+  text-decoration: none;
+  letter-spacing: 1.5px;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.btn-back:hover {
+  background: #5fa2ab;
+}
